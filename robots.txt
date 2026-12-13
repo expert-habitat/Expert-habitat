@@ -1,8 +1,7 @@
 User-agent: *
 Allow: /
 
-# Bloque la page de remerciement (noindex)
-Disallow: /merci.html
+# merci.html reste accessible aux robots pour qu'ils lisent sa balise noindex
 
 # Sitemap principal
 Sitemap: https://expert-habitat.github.io/Expert-habitat/sitemap.xml

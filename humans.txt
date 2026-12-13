@@ -10,6 +10,6 @@
   Merci à nos clients à Montpellier, Lattes, Castelnau-le-Lez pour leur confiance.
 
 /* SITE */
-  Dernière mise à jour: 2026-05-13
+  Dernière mise à jour: 2026-12-13
   Langue: fr-FR
   Zone: Montpellier 34000 Hérault 34
