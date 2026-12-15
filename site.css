@@ -130,3 +130,6 @@ body.sub .photo img,body.sub .gal img{border-radius:16px}
 .soc-tt{background:#000}
 .socials-light{margin-bottom:34px}
 .site-footer .soc-tt{box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.35)}
+.soc-g{background:#fff}
+a.rating{color:#fff; text-decoration:none}
+a.rating:hover{border-color:rgba(255,255,255,.5); background:rgba(255,255,255,.16)}

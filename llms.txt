@@ -15,7 +15,10 @@ Services:
 
 Contact: 06 11 09 77 11 - expert.habitat@icloud.com - SIRET 85114168900030 - EI Micro-entreprise TVA non applicable art. 293 B CGI
 Site: https://expert-habitat.github.io/Expert-habitat/
-Instagram: @expert.habitat34
+Instagram: https://www.instagram.com/expert.habitat34/
+Facebook: https://www.facebook.com/share/1EWTUJntsq/
+TikTok: https://www.tiktok.com/@expert.habitat
+Avis Google: https://maps.app.goo.gl/ZBGK53eJQHNnzq3F9
 
 Pages:
 - https://expert-habitat.github.io/Expert-habitat/zones-intervention.html
