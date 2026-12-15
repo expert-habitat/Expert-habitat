@@ -3,13 +3,14 @@
   Site: https://expert-habitat.github.io/Expert-habitat/
   Contact: expert.habitat@icloud.com
   Tel: 06 11 09 77 11
-  SIRET: 85114168900030 - EI Micro-entreprise Montpellier
+  SIRET: 85114168900030 - EI Micro-entreprise Cournonterral
   Métier: Couvreur Montpellier - Artisan couvreur charpentier Hérault
 
 /* THANKS */
   Merci à nos clients à Montpellier, Lattes, Castelnau-le-Lez pour leur confiance.
 
 /* SITE */
-  Dernière mise à jour: 2026-12-13
+  Dernière mise à jour: 2026-12-15
   Langue: fr-FR
-  Zone: Montpellier 34000 Hérault 34
+  Adresse: 5 Plan des Pilets, 34660 Cournonterral
+  Zone: Montpellier et tout l'Hérault (34)
