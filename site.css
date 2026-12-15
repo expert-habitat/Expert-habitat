@@ -120,16 +120,11 @@ body.sub .photo img,body.sub .gal img{border-radius:16px}
 /* ---------- Icônes réseaux sociaux ---------- */
 .soc-title{margin:18px 0 10px; font-size:.78rem; letter-spacing:.14em; text-transform:uppercase; color:var(--or); font-weight:800}
 .soc-title-dark{color:var(--or2); margin-top:0}
-.socials{display:flex; flex-wrap:wrap; gap:12px; margin-bottom:8px}
-.site-footer .socials a.soc,.socials a.soc{width:48px; height:48px; border-radius:50%; display:inline-flex; align-items:center; justify-content:center;
-  margin:0; opacity:1; color:#fff; text-decoration:none; transition:transform .15s ease, filter .15s ease}
-.socials a.soc:hover{transform:translateY(-2px); filter:brightness(1.1); color:#fff}
-.socials a.soc svg{width:24px; height:24px}
-.soc-fb{background:#1877F2}
-.soc-ig{background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fd5949 45%,#d6249f 60%,#285AEB 90%)}
-.soc-tt{background:#000}
+.socials{display:flex; flex-wrap:wrap; align-items:center; gap:12px; margin-bottom:8px}
+.site-footer .socials a.soc,.socials a.soc{width:32px; height:32px; display:inline-flex; margin:0; opacity:1; padding:0; background:none; transition:transform .15s ease}
+.socials a.soc:hover{transform:translateY(-2px)}
+.socials a.soc svg{width:32px; height:32px; display:block}
 .socials-light{margin-bottom:34px}
-.site-footer .soc-tt{box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.35)}
-.soc-g{background:#fff}
 a.rating{color:#fff; text-decoration:none}
 a.rating:hover{border-color:rgba(255,255,255,.5); background:rgba(255,255,255,.16)}
+.socials-light a.soc-g{border-radius:50%; box-shadow:0 0 0 1px #DDD7CC}
