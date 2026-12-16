@@ -285,15 +285,23 @@ section{padding:72px 0}
 .site-header.scrolled{box-shadow:0 10px 30px -14px rgba(20,15,5,.35)}
 @media (prefers-reduced-motion: no-preference){
   .js .m-item:not(.m-in){opacity:0; transform:translate3d(var(--mx,0),var(--my,34px),0) scale(var(--ms,1))}
-  .js .m-item.m-in{transition:opacity .85s cubic-bezier(.2,.7,.2,1), transform 1s cubic-bezier(.2,.7,.2,1)}
+  .js .m-item.m-in{transition:opacity var(--m-o,.85s) cubic-bezier(.2,.7,.2,1), transform var(--m-t,1s) cubic-bezier(.2,.7,.2,1)}
   .js .m-left{--mx:-36px; --my:0px}
   .js .m-card{--my:46px; --ms:.94}
   .js .m-fig{--my:24px; --ms:.88}
-  .js .m-photo{opacity:1!important; transform:none!important; clip-path:inset(0 0 0 100% round 22px); transition:clip-path 1.2s cubic-bezier(.7,0,.2,1)}
-  .js .m-photo img{transform:scale(1.22); transition:transform 1.8s cubic-bezier(.2,.7,.2,1)}
+  .js .m-photo{opacity:1!important; transform:none!important; clip-path:inset(0 0 0 100% round 22px); transition:clip-path var(--m-c,1.2s) cubic-bezier(.7,0,.2,1)}
+  .js .m-photo img{transform:scale(var(--m-z,1.22)); transition:transform var(--m-zt,1.8s) cubic-bezier(.2,.7,.2,1)}
   .js .m-photo.m-in{clip-path:inset(0 0 0 0 round 22px)}
   .js .m-photo.m-in img{transform:scale(1)}
-  .js h2.uline::after{transform:scaleX(0); transition:transform .9s cubic-bezier(.2,.7,.2,1) .35s}
+  .js h2.uline::after{transform:scaleX(0); transition:transform var(--m-u,.9s) cubic-bezier(.2,.7,.2,1) .35s}
+  @media (max-width:760px){
+    :root{--m-o:1.3s; --m-t:1.5s; --m-c:1.7s; --m-z:1.4; --m-zt:2.4s; --m-u:1.4s}
+    .js .m-item{--my:70px}
+    .js .m-left{--mx:-90px; --my:0px}
+    .js .m-card{--my:90px; --ms:.82}
+    .js .m-fig{--my:50px; --ms:.7}
+    .js .m-photo{clip-path:inset(0 0 100% 0 round 22px)}
+  }
   .js h2.uline.m-in::after{transform:scaleX(1)}
   .hero::before{animation:heroZoom 2.4s cubic-bezier(.2,.7,.2,1) both}
   .js .hero .wrap > *{animation:heroIn .9s cubic-bezier(.2,.7,.2,1) both}
@@ -894,7 +902,7 @@ document.getElementById('devisForm').addEventListener('submit', function(){
   addEventListener('scroll', function(){ if(!ticking){ ticking = true; requestAnimationFrame(onScroll); } }, {passive:true});
   onScroll();
   if(reduce || !('IntersectionObserver' in window)) return;
-  var items = [];
+  var mobile = innerWidth < 761, items = [];
   function add(el, kind){ if(!el || el.classList.contains('m-item')) return; el.classList.add('m-item'); if(kind) el.classList.add(kind); items.push(el); }
   document.querySelectorAll('section.reveal').forEach(function(sec){
     sec.querySelectorAll('h2').forEach(function(h){ if(h.closest('form')) return; h.classList.add('uline'); if(getComputedStyle(h).textAlign === 'center') h.classList.add('uline-c'); });
@@ -913,11 +921,11 @@ document.getElementById('devisForm').addEventListener('submit', function(){
     entries.forEach(function(e){
       if(!e.isIntersecting) return;
       var el = e.target; io.unobserve(el);
-      el.style.transitionDelay = (Math.min(n++, 8) * 90) + 'ms';
+      el.style.transitionDelay = (Math.min(n++, 8) * (mobile ? 170 : 90)) + 'ms';
       el.classList.add('m-in');
-      setTimeout(function(){ el.style.transitionDelay = ''; el.classList.remove('m-item', 'm-left', 'm-card', 'm-fig', 'm-photo'); }, 2000 + n * 90);
+      setTimeout(function(){ el.style.transitionDelay = ''; el.classList.remove('m-item', 'm-left', 'm-card', 'm-fig', 'm-photo'); }, (mobile ? 3000 : 2000) + n * 170);
     });
-  }, {threshold:0, rootMargin:'0px 0px -10% 0px'});
+  }, {threshold:0, rootMargin: mobile ? '0px 0px -18% 0px' : '0px 0px -10% 0px'});
   items.forEach(function(el){ io.observe(el); });
 })();
 </script>
